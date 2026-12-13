@@ -1,0 +1,19 @@
+The libraries are unmodified upstream binaries.
+
+MySQL Connector/J 9.5.0
+Binary and source artifacts:
+https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/9.5.0/
+Upstream: https://github.com/mysql/mysql-connector-j
+
+Protocol Buffers Java 4.31.1
+Binary and source artifacts:
+https://repo.maven.apache.org/maven2/com/google/protobuf/protobuf-java/4.31.1/
+Upstream: https://github.com/protocolbuffers/protobuf/tree/v31.1
+
+OpenJFX 17.0.15 (Windows x64)
+Binary and source artifacts:
+https://repo.maven.apache.org/maven2/org/openjfx/javafx-base/17.0.15/
+https://repo.maven.apache.org/maven2/org/openjfx/javafx-graphics/17.0.15/
+https://repo.maven.apache.org/maven2/org/openjfx/javafx-media/17.0.15/
+Upstream: https://github.com/openjdk/jfx17u
+SDK and additional legal notices: https://gluonhq.com/products/javafx/

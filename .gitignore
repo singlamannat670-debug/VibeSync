@@ -1,0 +1,6 @@
+out/
+.env
+*.log
+.idea/
+.vscode/
+music/
