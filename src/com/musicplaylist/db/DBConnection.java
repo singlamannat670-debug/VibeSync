@@ -3,7 +3,6 @@ package com.musicplaylist.db;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
-
 public final class DBConnection {
 
     private DBConnection() {

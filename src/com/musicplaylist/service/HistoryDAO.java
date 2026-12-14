@@ -18,8 +18,6 @@ public class HistoryDAO {
             p.executeUpdate();
         }
     }
-
-    // Get last 20 played songs
     public List<String> getRecent() throws SQLException {
 
         List<String> rows = new ArrayList<>();
