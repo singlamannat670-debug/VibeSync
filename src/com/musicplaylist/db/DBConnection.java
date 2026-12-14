@@ -23,7 +23,6 @@ public final class DBConnection {
                 "MUSIC_DB_PASSWORD",
                 "root"
         );
-
         return DriverManager.getConnection(url, user, password);
     }
 }

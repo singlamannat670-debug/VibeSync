@@ -7,8 +7,6 @@ import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 public class HistoryDAO {
-
-    // Save song playback history
     public void record(int songId) throws SQLException {
 
         String sql = "INSERT INTO play_history(song_id) VALUES(?)";
