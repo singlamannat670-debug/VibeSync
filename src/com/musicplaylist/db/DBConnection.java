@@ -20,7 +20,6 @@ public final class DBConnection {
                 "MUSIC_DB_USER",
                 "root"
         );
-
         String password = System.getenv().getOrDefault(
                 "MUSIC_DB_PASSWORD",
                 "root"

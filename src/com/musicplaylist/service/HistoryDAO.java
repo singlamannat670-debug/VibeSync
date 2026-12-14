@@ -6,7 +6,6 @@ import com.musicplaylist.db.DBConnection;
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
-
 public class HistoryDAO {
 
     // Save song playback history

@@ -17,7 +17,6 @@ public class DatabaseSetup {
             addColumn(s, "ALTER TABLE songs ADD COLUMN file_path VARCHAR(1024)");
         }
     }
-
     private static void addColumn(Statement s, String sql) throws SQLException {
         try {
             s.executeUpdate(sql);
