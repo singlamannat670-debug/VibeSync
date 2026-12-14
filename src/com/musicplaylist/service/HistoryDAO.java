@@ -16,6 +16,7 @@ public class HistoryDAO {
             p.executeUpdate();
         }
     }
+    
     public List<String> getRecent() throws SQLException {
 
         List<String> rows = new ArrayList<>();

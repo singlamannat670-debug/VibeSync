@@ -16,6 +16,7 @@ public class DatabaseSetup {
             addColumn(s, "ALTER TABLE songs ADD COLUMN genre VARCHAR(80) DEFAULT 'Unknown'");
             addColumn(s, "ALTER TABLE songs ADD COLUMN file_path VARCHAR(1024)");
         }
+        
     }
     private static void addColumn(Statement s, String sql) throws SQLException {
         try {

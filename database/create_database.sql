@@ -8,6 +8,7 @@ CREATE TABLE IF NOT EXISTS songs (
   genre VARCHAR(80) DEFAULT 'Unknown',
   file_path VARCHAR(1024)
 );
+
 CREATE TABLE IF NOT EXISTS play_history (
   id INT AUTO_INCREMENT PRIMARY KEY,
   song_id INT NOT NULL,
