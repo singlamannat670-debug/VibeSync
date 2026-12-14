@@ -8,7 +8,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class PlaylistFileManager {
-
     // Save playlist songs in a text file
     public void savePlaylist(List<Song> songs, String fileName)
             throws IOException {
