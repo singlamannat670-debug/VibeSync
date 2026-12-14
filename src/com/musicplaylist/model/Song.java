@@ -8,7 +8,6 @@ public class Song {
     private int durationSeconds;
     private String genre;
     private String filePath;
-
     public Song(int id, String title, String artist, int durationSeconds, String genre) {
         this(id, title, artist, durationSeconds, genre, null);
     }
